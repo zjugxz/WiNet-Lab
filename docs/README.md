@@ -2,6 +2,8 @@
 
 本目录供用户及后续 agent 了解已确认需求、当前进度和证据。文档随任务进展更新。
 
+最新本地内容批次：[Advanced Materials 智能透明超表面 Research 卡片](verification/research-intelligent-transparency-metasurface-2026-11-30.md)（2026-11-30）。用户明确要求将 p77 加入 Research 的 Bits Meet Physics；现为该分区首张卡片，显示 Advanced Materials 2026、复用 p77 Cite、提供原字节完整 Demo，并使用 15 秒、714 kb/s 的轻量网页预览与封面。未找到或公开 PDF。Research 当前三方向共9篇、8段视频；本地验证完成后等待用户查看，未推送。
+
 最新发布：[旧个人主页根地址跳转](verification/personal-homepage-root-redirect-2026-09-23.md)（2026-09-23）。用户授权后，`zjugxz/zjugxz.github.io` 已由旧Jekyll主页切换为指向 `https://zjugxz.github.io/xiuzhen-guo-homepage/` 的客户端跳转站；根页和旧子路径、桌面与手机均验证通过。功能提交`1b0bebc`、部署提交`cc53edb`，Deploy site #185与Pages build #148均success；旧源码和Git历史保留，等待用户实际访问确认。
 
 最新本地内容批次：[2026年11月 Home News 与 Advanced Materials 论文](verification/home-publication-p77-2026-11-30.md)（2026-11-30）。Home 新增3条11月消息和1条10月消息；Long Tan消息已按中国科协正式中文项目名替换为`CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students`，不再含占位符。Publications 新增 p77 及 Wiley Text/BibTeX/RIS Cite，当前76条记录、75个出版入口。Crossref/DOI 已核对正式题名、作者、2026-11-18在线日期及文章号 e75743；IF来自用户。两种base构建、17项回归、Cite专项及子路径检查通过；奖项名称替换后的增量验证见同一记录。仅本地实现，未推送，等待用户查看确认。
@@ -24,11 +26,11 @@
 
 网站地址：[WiNet Lab](https://zjugxz.github.io/WiNet-Lab/)。用户于2026-09-18明确要求更新文档后上传当前本地网站，已上传发布提交918672b，Actions构建/部署及线上关键页面检查通过，具体证据见[发布记录](verification/release-2026-09-18.md)。此前线上版本为f943625；技术验证或发布均不等于用户完成整站验收。
 
-当前内容：Home正式介绍、词云及12条News；Research三方向及8篇研究；Publications 76条记录、75个出版入口；People、Gallery、Contact合作/招生文字和邮箱。在线后台未实现。
+当前内容：Home正式介绍、词云及12条News；Research三方向及9篇研究；Publications 76条记录、75个出版入口；People、Gallery、Contact合作/招生文字和邮箱。在线后台未实现。
 
 最新功能：[Research Cite多格式引用](verification/research-cite-2026-09-18.md)已随1b225ec发布，Actions成功；线上三篇×三格式的查看、复制、下载均验证通过，投稿论文无入口。具体部署及验证结果见[Cite发布记录](verification/release-cite-2026-09-18.md)。此前仅Bib和本地阶段记录保留作为历史。
 
-Research每方向有Demo优先，无Demo不显示按钮；受限论文显示不可点击的Paper coming soon，PDF不在公开目录。已发表3篇显示暖棕色衬线刊会名称及年份；投稿3篇不填刊会/年份，仅保留接口。上传使用基于远程既有历史的干净快照，不把曾包含受限PDF的本地开发历史上传；原历史仅保留在本地备份分支，原稿留在Git忽略的resources中。
+Research每方向有Demo优先，无Demo不显示按钮；无本地PDF的论文显示不可点击的Paper coming soon，PDF不在公开目录。已发表5篇显示暖棕色衬线刊会名称及年份；投稿4篇不填刊会/年份，仅保留接口。上传使用基于远程既有历史的干净快照，不把曾包含受限PDF的本地开发历史上传；原历史仅保留在本地备份分支，原稿留在Git忽略的resources中。
 
 [Contact实现与验证](verification/contact-2026-09-18.md)已完成合作介绍、Join Us招生说明和guoxz@zju.edu.cn邮箱入口，已纳入本次发布范围，尚未记为用户验收。
 

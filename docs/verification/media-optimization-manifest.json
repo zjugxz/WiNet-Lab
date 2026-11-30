@@ -1,6 +1,13 @@
 {
   "previews": [
     {
+      "id": "intelligent-transparency-metasurfaces",
+      "source": "research/intelligent-transparency-metasurfaces/preview.mp4",
+      "beforeBytes": 18412995,
+      "afterBytes": 1340317,
+      "sha256": "556d299d7b8e7582f9f2387068fc599321a573fb0e318d259dff3febc29ac616"
+    },
+    {
       "id": "magnetic-rf-computing",
       "source": "research/magnetic-rf-computing/preview.mp4",
       "beforeBytes": 12227137,
@@ -51,6 +58,12 @@
     }
   ],
   "downloads": [
+    {
+      "id": "intelligent-transparency-metasurfaces",
+      "type": "demo",
+      "source": "research/intelligent-transparency-metasurfaces/demo.mp4",
+      "sha256": "47607980c4fb3c964c6ee02c712f1879751a609481c06ab5d911de2447818775"
+    },
     {
       "id": "magnetic-rf-computing",
       "type": "pdf",

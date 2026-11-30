@@ -19,7 +19,7 @@ const sourceText = async (id, ext) =>
   (await readFile(`src/data/citations/${id}.${ext}`, 'utf8'))
     .replace(/\r\n?/g, '\n')
     .trim() + '\n';
-assert.equal(published.length, 4);
+assert.equal(published.length, 5);
 // Independently cross-check bibliographic fields against the verified publication list.
 for (const paper of published) {
   const record = publications.find((p) => p.title === paper.title);
@@ -42,7 +42,7 @@ for (const paper of published) {
   );
   assert.equal(
     [values('SP')[0], values('EP')[0]].filter(Boolean).join('-'),
-    record.pages,
+    record.pages ?? record.articleNumber,
   );
   assert.equal(values('VL')[0], record.volume);
   assert.equal(values('IS')[0], record.issue);
@@ -73,7 +73,7 @@ try {
       page.on('pageerror', (error) => errors.push(error.message));
       await page.goto(`${origin}${base}research/`);
       await expect(page.getByRole('button', { name: /^Cite: / })).toHaveCount(
-        4,
+        published.length,
       );
       for (const paper of published) {
         const opener = page.getByRole('button', {
@@ -250,17 +250,17 @@ try {
             name: format.ext === 'txt' ? /^Cite: / : format.label,
             exact: true,
           });
-          await expect(links).toHaveCount(4);
+          await expect(links).toHaveCount(5);
           const ready = plain.waitForEvent('download');
           await links.first().click();
           const download = await ready;
           assert.equal(
             download.suggestedFilename(),
-            `magnetic-rf-computing.${format.ext}`,
+            `p77.${format.ext}`,
           );
           assert.equal(
             await readFile(await download.path(), 'utf8'),
-            await sourceText('magnetic-rf-computing', format.ext),
+            await sourceText('p77', format.ext),
           );
         }
       } finally {

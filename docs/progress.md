@@ -1,6 +1,10 @@
 # 当前进度
 
-更新时间：2026-11-05（Asia/Shanghai）。
+更新时间：2026-11-30（Asia/Shanghai）。
+
+## 当前任务：Advanced Materials 智能透明超表面加入 Research（本地完成，待用户确认）
+
+用户要求将`Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces`加入Bits Meet Physics。已新增为该方向首张卡片，显示Advanced Materials 2026并复用p77的Text/BibTeX/RIS Cite；原始2分06秒Demo逐字节公开，另生成960×512、15秒、714 kb/s、faststart的轻量预览和封面。较长预览会阻塞同排第二段视频，媒体回归发现后改为短预览，完整内容仍由Demo提供。没有本地PDF，Paper保持coming soon且未生成文件。Research现为9篇、8段视频、5个已发表Cite及12项下载。验证结果见[专项记录](verification/research-intelligent-transparency-metasurface-2026-11-30.md)。仅本地实现，未推送，等待用户查看确认。
 
 ## 当前任务：张子康照片更新（2026-11-05，已发布，待用户确认）
 

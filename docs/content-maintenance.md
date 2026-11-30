@@ -68,7 +68,7 @@ Edit [publications.json](../src/data/publications.json) for publication content.
 
 ### 2026-11-30 Advanced Materials paper
 
-Add the DOI-backed journal article as `p77` with `sourceNumber: 77` and `displayPriority: 2`, placing it ahead of p76 in the 2026 group without renumbering older records. Crossref and DOI content negotiation queried on 2026-11-30 confirm the formal title, 14-author order, Advanced Materials, online publication on 2026-11-18, article number `e75743`, and DOI `10.1002/adma.75743`. The publisher-style Text export omits the title by design; BibTeX and RIS retain the full title and authors. Keep the public link on HTTPS DOI. This publication entry does not authorize restoring the withheld Research PDF or adding a Research card.
+Add the DOI-backed journal article as `p77` with `sourceNumber: 77` and `displayPriority: 2`, placing it ahead of p76 in the 2026 group without renumbering older records. Crossref and DOI content negotiation queried on 2026-11-30 confirm the formal title, 14-author order, Advanced Materials, online publication on 2026-11-18, article number `e75743`, and DOI `10.1002/adma.75743`. The publisher-style Text export omits the title by design; BibTeX and RIS retain the full title and authors. Keep the public link on HTTPS DOI. The user later authorized a Research card for p77 on 2026-11-30, but no PDF was supplied or authorized; the card therefore reuses the citation and Demo while its Paper control remains unavailable.
 
 ### 2026-10-28 accepted TMC paper
 

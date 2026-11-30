@@ -140,6 +140,10 @@ export function initializeResearchVideos() {
     });
     // Buffer growth can free the connection for the next clip.
     video.addEventListener('progress', updateAll);
+    // Small cached files may finish before Chromium emits a final progress
+    // event. These readiness signals ensure the queue still advances.
+    video.addEventListener('canplaythrough', updateAll);
+    video.addEventListener('suspend', updateAll);
     video.addEventListener('loadedmetadata', updateAll);
     video.addEventListener('durationchange', updateAll);
   }

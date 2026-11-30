@@ -6,6 +6,26 @@
       "subtitle": "Smart and Programmable Wireless Systems",
       "papers": [
         {
+          "id": "intelligent-transparency-metasurfaces",
+          "title": "Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces",
+          "citationId": "p77",
+          "publication": {
+            "venue": "Advanced Materials",
+            "year": 2026,
+            "status": "published"
+          },
+          "summary": "An intelligent transparency metasurface that combines acoustic-electromagnetic information sensing with security protection in a programmable physical platform.",
+          "preview": {
+            "type": "video",
+            "src": "research/intelligent-transparency-metasurfaces/preview.mp4",
+            "poster": "research/intelligent-transparency-metasurfaces/poster.jpg"
+          },
+          "demo": {
+            "src": "research/intelligent-transparency-metasurfaces/demo.mp4",
+            "filename": "intelligent-transparency-metasurfaces-demo.mp4"
+          }
+        },
+        {
           "id": "magnetic-rf-computing",
           "title": "Physical computing across magnetic and RF domains for passive wireless information retrieval",
           "citationId": "magnetic-rf-computing",
