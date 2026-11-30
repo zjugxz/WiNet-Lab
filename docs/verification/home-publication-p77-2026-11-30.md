@@ -33,3 +33,7 @@ The user requested four Home News records: three dated November 2026 for an inte
 - The running `http://127.0.0.1:4321/` preview returned HTTP 200, contained the complete name and `PhD student Long Tan was selected for the`, and contained no `XXXXXX` placeholder.
 
 This is local technical verification, not user acceptance or authorization to push GitHub. Existing unrelated changes to `docs/github-hosting.md`, `.zcodeignore`, and the personal-homepage audit remain outside this batch.
+
+## Release update
+
+Later on 2026-11-30, the user changed the p76 Home News venue label from the formal `IEEE Transactions on Mobile Computing` to the compact `IEEE TMC`; the Publications record still uses the formal journal name. The regression assertion and maintenance documentation were updated accordingly. The user then explicitly authorized publishing today's complete batch to GitHub. This authorization does not include the unrelated September files listed above; release status is tracked in [release-2026-11-30.md](release-2026-11-30.md).

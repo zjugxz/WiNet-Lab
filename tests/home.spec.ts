@@ -95,7 +95,7 @@ test('homepage content, links, local assets and accessibility', async ({
   );
   await expect(news).not.toContainText('XXXXXX');
   await expect(news).toContainText('Cover Paper');
-  await expect(news).toContainText('IEEE Transactions on Mobile Computing');
+  await expect(news).toContainText('IEEE TMC');
   await expect(news).toContainText('SoftNB');
   await expect(
     page.getByText('Updates coming soon', { exact: true }),

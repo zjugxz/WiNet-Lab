@@ -2,6 +2,10 @@
 
 更新时间：2026-11-30（Asia/Shanghai）。
 
+## 当前任务：2026-11-30 今日改动发布（已授权，推送进行中）
+
+用户已明确要求将今天的改动推送GitHub。发布范围为 Home 新News与`IEEE TMC`缩写、p77 Advanced Materials Publication/Cite、CAST博士生专项计划英文名称、Research智能透明超表面卡片/媒体/Cite，以及Gallery第二张Group photo尺寸统一；不包含9月遗留的`docs/github-hosting.md`、`.zcodeignore`和个人主页审计文档，也不公开受限PDF或原始`resources/`。本地整树验证已通过：Astro检查零问题、两种base各24页、17/17浏览器回归、Publications 75×3 Cite、Research 5×3 Cite/12项下载/受限PDF 404、Research媒体与Gallery两种base均通过。媒体时序检查将滚动后播放等待上限从5秒统一为30秒，页面逻辑未改。发布、Actions和线上核验状态见[发布记录](verification/release-2026-11-30.md)；技术发布不记为用户验收。
+
 ## 当前任务：Gallery 第二张 Group photo 尺寸修复（本地完成，待用户确认）
 
 用户反馈2026 Group photo第二张竖图尺寸与其他图片不一致。Gallery缩略图现统一为4:3媒体区域，图片使用`object-fit: contain`，因此竖图完整居中且不再撑高网格，不拉伸、不裁切；五张公开WebP、数据顺序和静态展示方式均未改变。验证结果见[专项记录](verification/gallery-uniform-photo-size-2026-11-30.md)。仅本地实现，未推送，等待用户查看确认。

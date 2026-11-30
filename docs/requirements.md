@@ -18,6 +18,8 @@
 
 ## 网站
 
+- 2026-11-30用户明确要求将今天的改动推送GitHub仓库。发布范围为当天已完成的Home News、Advanced Materials Publications/Research、CAST博士生专项计划英文名称、Gallery尺寸修复，以及用户当天将Home p76 News刊名改为`IEEE TMC`的调整；目标为`zjugxz/WiNet-Lab`的`main`。不得夹带9月遗留未提交文件，不公开未录用PDF或原始`resources/`，发布成功不等于用户验收。
+
 - 2026-11-30用户指出Gallery中Group photo的第二张照片尺寸与其他图片不一致，要求修复。统一所有缩略图的4:3媒体区域；第二张竖图使用`object-fit: contain`完整显示，允许留白但不拉伸、不裁切。保持图片文件、顺序、静态不可点击和桌面三列/手机自适应布局不变。本轮仅本地修改，不自动推送。
 
 - 2026-11-30用户明确要求将`Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces`加入Research页的Bits Meet Physics板块。沿用已核验的Publications p77书目与Wiley Cite，显示Advanced Materials 2026；使用用户resources中的display/demo视频，公开完整原字节Demo并生成带封面的轻量网页预览。当前没有PDF，不生成或恢复Paper下载；原resources保持忽略。本轮仅本地更新，不自动推送。

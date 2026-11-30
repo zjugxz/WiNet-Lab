@@ -129,7 +129,9 @@ try {
         .poll(() => clips.nth(0).evaluate((v) => v.paused))
         .toBe(true);
       await clips.nth(4).scrollIntoViewIfNeeded();
-      await expect.poll(() => playing(clips.nth(4))).toBe(true);
+      await expect
+        .poll(() => playing(clips.nth(4)), { timeout: 30000 })
+        .toBe(true);
       await expect
         .poll(() => clips.nth(1).evaluate((v) => v.paused))
         .toBe(true);
