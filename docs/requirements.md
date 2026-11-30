@@ -18,7 +18,7 @@
 
 ## 网站
 
-- 2026-11-30用户要求在Home新增4条News：3条2026-11消息（Advanced Materials智能超表面论文录用、Xiuzhen Guo受邀担任ACM WWW 2027 Area Chair、受邀担任ACM MobiSys 2027 TPC）以及1条2026-10的Long Tan获奖消息。Long Tan消息中的`XXXXXX（中国科协博士生青托XX）`按用户原文保留为待补占位，不猜测正式奖项名称。用户同时要求将 DOI `10.1002/adma.75743` 加入Publications。DOI元数据确认正式题名、14位作者、Advanced Materials、2026-11-18在线发表和文章号e75743；首页IF=29.4仅按用户提供内容展示，不作为独立核验标签。本轮授权本地内容更新，不自动沿用此前GitHub推送授权，不新增Research卡片或公开PDF。
+- 2026-11-30用户要求在Home新增4条News：3条2026-11消息（Advanced Materials智能超表面论文录用、Xiuzhen Guo受邀担任ACM WWW 2027 Area Chair、受邀担任ACM MobiSys 2027 TPC）以及1条2026-10的Long Tan获奖消息。用户随后补充奖项全称为“中国科协青年科技人才培育工程博士生专项计划”，并要求核实英文名称后替换占位。中国科协2026年管理办法确认这是独立项目，且与此前“青年人才托举工程博士生专项计划”不同；CAST英文站及同期官方Newsletter未提供逐字对应的官方英文专名，因此网站采用忠实、无歧义的规范译名`CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students`，消息表述为`was selected for`，不把入选培育计划写成获得奖项。用户同时要求将 DOI `10.1002/adma.75743` 加入Publications。DOI元数据确认正式题名、14位作者、Advanced Materials、2026-11-18在线发表和文章号e75743；首页IF=29.4仅按用户提供内容展示，不作为独立核验标签。本轮授权本地内容更新，不自动沿用此前GitHub推送授权，不新增Research卡片或公开PDF。
 
 - 2026-10-28用户提供一篇刚被录用的 IEEE Transactions on Mobile Computing 论文 BibTeX：`An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning`，DOI `10.1109/TMC.2026.3739401`。本轮将其作为 Publications 新增记录并补齐 Cite 三种格式；用户查看后指出 Publications 首屏和 Home 均未看到相关信息，因此进一步要求 Home 增加录用消息，并将该论文置于 Publications 的2026分组首位。不据此新增 Research 卡片、公开 PDF 或媒体资源。Crossref 于 2026-10-28 返回匹配元数据。用户随后明确授权将本轮更新推送至 GitHub 远程仓库。
 

@@ -4,7 +4,7 @@
 
 最新发布：[旧个人主页根地址跳转](verification/personal-homepage-root-redirect-2026-09-23.md)（2026-09-23）。用户授权后，`zjugxz/zjugxz.github.io` 已由旧Jekyll主页切换为指向 `https://zjugxz.github.io/xiuzhen-guo-homepage/` 的客户端跳转站；根页和旧子路径、桌面与手机均验证通过。功能提交`1b0bebc`、部署提交`cc53edb`，Deploy site #185与Pages build #148均success；旧源码和Git历史保留，等待用户实际访问确认。
 
-最新本地内容批次：[2026年11月 Home News 与 Advanced Materials 论文](verification/home-publication-p77-2026-11-30.md)（2026-11-30）。Home 新增3条11月消息和1条10月消息；Publications 新增 p77 及 Wiley Text/BibTeX/RIS Cite，当前76条记录、75个出版入口。Crossref/DOI 已核对正式题名、作者、2026-11-18在线日期及文章号 e75743；IF和News措辞来自用户，Long Tan奖项占位原样保留。两种base构建、17项回归、Cite专项及子路径检查通过。仅本地实现，未推送，等待用户查看确认。
+最新本地内容批次：[2026年11月 Home News 与 Advanced Materials 论文](verification/home-publication-p77-2026-11-30.md)（2026-11-30）。Home 新增3条11月消息和1条10月消息；Long Tan消息已按中国科协正式中文项目名替换为`CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students`，不再含占位符。Publications 新增 p77 及 Wiley Text/BibTeX/RIS Cite，当前76条记录、75个出版入口。Crossref/DOI 已核对正式题名、作者、2026-11-18在线日期及文章号 e75743；IF来自用户。两种base构建、17项回归、Cite专项及子路径检查通过；奖项名称替换后的增量验证见同一记录。仅本地实现，未推送，等待用户查看确认。
 
 老师个人主页独立项目：`zjugxz/xiuzhen-guo-homepage` 现已发布到项目站点；此前对参考站 `marsyang.site` 的 15 个公开页面、桌面/手机导航、招生说明交互与已知缺陷完成的[全量审计](verification/personal-homepage-reference-audit-2026-09-23.md)（2026-09-23）保留为早期实施依据，其中“空仓库、未启用Pages”等状态已不再代表当前线上状态。
 

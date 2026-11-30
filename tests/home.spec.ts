@@ -90,7 +90,10 @@ test('homepage content, links, local assets and accessibility', async ({
   await expect(news).toContainText('Advanced Materials (IF=29.4)');
   await expect(news).toContainText('Area Chair for ACM WWW (CCF-A) 2027');
   await expect(news).toContainText('TPC of ACM MobiSys 2027');
-  await expect(news).toContainText('XXXXXX (中国科协博士生青托XX)');
+  await expect(news).toContainText(
+    'CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students',
+  );
+  await expect(news).not.toContainText('XXXXXX');
   await expect(news).toContainText('Cover Paper');
   await expect(news).toContainText('IEEE Transactions on Mobile Computing');
   await expect(news).toContainText('SoftNB');

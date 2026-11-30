@@ -486,11 +486,11 @@ Crossref API 于 2026-10-28 查询成功（HTTP 200），题名、作者顺序�
 
 ## 2026-11-30：新增11月News与Advanced Materials论文（本地完成，待用户确认）
 
-用户要求Home新增3条2026-11消息和1条2026-10消息，并将 DOI `10.1002/adma.75743` 加入Publications。Home按用户顺序展示Advanced Materials智能超表面论文、ACM WWW 2027 Area Chair、ACM MobiSys 2027 TPC，10月Long Tan消息排在原TMC消息前；`XXXXXX（中国科协博士生青托XX）`按原文保留待补。IF=29.4仅来自用户提供，不作为Publication标签。
+用户要求Home新增3条2026-11消息和1条2026-10消息，并将 DOI `10.1002/adma.75743` 加入Publications。Home按用户顺序展示Advanced Materials智能超表面论文、ACM WWW 2027 Area Chair、ACM MobiSys 2027 TPC，10月Long Tan消息排在原TMC消息前。用户随后补充Long Tan项目全称为“中国科协青年科技人才培育工程博士生专项计划”，要求核实英文名称并替换占位；中国科协2026年管理办法确认该名称及其与旧“青年人才托举工程博士生专项计划”的区别。CAST英文站和同期官方Newsletter未检出逐字对应的官方译名，网站采用规范译名`CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students`，并按项目入选事实改为`was selected for`。IF=29.4仅来自用户提供，不作为Publication标签。
 
 Crossref与DOI内容协商于2026-11-30查询成功，确认论文正式题名、14位作者、Advanced Materials、2026-11-18在线发表、文章号e75743和 DOI。新增p77、HTTPS Paper入口及Wiley Text/BibTeX/RIS Cite；`displayPriority: 2`使p77位于2026分组首位、p76次之。不新增Research卡片，不公开或恢复受限PDF。
 
-验证完成：astro check 59文件零诊断；根路径与`/WiNet-Lab/`各构建24页；Home/Publications 17项回归通过；75条Cite×三格式在两种base均通过静态/HTTP、对话框、无JS、390/1440px和axe检查；子路径检查确认76条论文且零失败请求。4321开发预览及桌面/390px截图确认12条News和p77首位，无重叠。详见[本轮验证记录](verification/home-publication-p77-2026-11-30.md)。本轮不沿用此前推送授权，未推送GitHub，等待用户查看确认。
+原批次验证完成：astro check 59文件零诊断；根路径与`/WiNet-Lab/`各构建24页；Home/Publications 17项回归通过；75条Cite×三格式在两种base均通过静态/HTTP、对话框、无JS、390/1440px和axe检查；子路径检查确认76条论文且零失败请求。4321开发预览及桌面/390px截图确认12条News和p77首位，无重叠。Long Tan名称替换后又完成JSON解析、Astro检查、两种base构建、Home专项测试和本地预览核查，结果记录于[本轮验证记录](verification/home-publication-p77-2026-11-30.md)。本轮不沿用此前推送授权，未推送GitHub，等待用户查看确认。
 
 ## 当前优先任务 F02：真实资料整合与网站初版
 
