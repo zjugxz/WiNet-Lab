@@ -2,7 +2,7 @@
 
 本目录供用户及后续 agent 了解已确认需求、当前进度和证据。文档随任务进展更新。
 
-最新发布批次：[2026-11-30 内容与 Gallery 更新](verification/release-2026-11-30.md)。用户已明确授权将今天的 Home News、Advanced Materials Publication/Research、CAST 博士生专项计划英文名称、Gallery 尺寸修复及 Home 的 `IEEE TMC` 缩写推送 `main`。本地整树验证已通过；发布记录区分本地提交、GitHub 推送、Actions/Pages 验证和用户验收，当前以该记录中的实时状态为准。
+最新发布批次：[2026-11-30 内容与 Gallery 更新](verification/release-2026-11-30.md)。用户明确授权的 Home News、Advanced Materials Publication/Research、CAST 博士生专项计划英文名称、Gallery 尺寸修复及 Home 的 `IEEE TMC` 缩写已推送`main`；Actions 46389141176 success，线上Home、Publications、Research、Gallery、Cite、媒体哈希及受限PDF 404均已核验。技术发布不等于用户验收。
 
 最新本地修复：[Gallery 缩略图尺寸统一](verification/gallery-uniform-photo-size-2026-11-30.md)（2026-11-30）。2026 Group photo 的第二张竖图不再按自然比例撑高网格；五张缩略图统一使用4:3媒体区域，竖图通过`object-fit: contain`完整居中显示，不拉伸、不裁切。图片文件、顺序和数据未改。已纳入用户授权的2026-11-30发布批次。
 

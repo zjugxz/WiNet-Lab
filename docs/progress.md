@@ -2,9 +2,9 @@
 
 更新时间：2026-11-30（Asia/Shanghai）。
 
-## 当前任务：2026-11-30 今日改动发布（已授权，推送进行中）
+## 当前任务：2026-11-30 今日改动已发布（待用户确认）
 
-用户已明确要求将今天的改动推送GitHub。发布范围为 Home 新News与`IEEE TMC`缩写、p77 Advanced Materials Publication/Cite、CAST博士生专项计划英文名称、Research智能透明超表面卡片/媒体/Cite，以及Gallery第二张Group photo尺寸统一；不包含9月遗留的`docs/github-hosting.md`、`.zcodeignore`和个人主页审计文档，也不公开受限PDF或原始`resources/`。本地整树验证已通过：Astro检查零问题、两种base各24页、17/17浏览器回归、Publications 75×3 Cite、Research 5×3 Cite/12项下载/受限PDF 404、Research媒体与Gallery两种base均通过。媒体时序检查将滚动后播放等待上限从5秒统一为30秒，页面逻辑未改。发布、Actions和线上核验状态见[发布记录](verification/release-2026-11-30.md)；技术发布不记为用户验收。
+用户明确授权的今日批次已推送`zjugxz/WiNet-Lab`的`main`：Home新News与`IEEE TMC`缩写、p77 Advanced Materials Publication/Cite、CAST博士生专项计划英文名称、Research智能透明超表面卡片/媒体/Cite，以及Gallery第二张Group photo尺寸统一。9月遗留的`docs/github-hosting.md`、`.zcodeignore`和个人主页审计文档未纳入，受限PDF和原始`resources/`未公开。本地整树验证通过；Actions [46389141176](https://github.com/zjugxz/WiNet-Lab/actions/runs/46389141176) success。线上Home、Publications、Research、Gallery、p77两处Cite、预览与完整Demo哈希、手机无溢出及5个无PDF地址404均通过。发布详情见[发布记录](verification/release-2026-11-30.md)；等待用户线上查看，技术发布不记为用户验收。
 
 ## 当前任务：Gallery 第二张 Group photo 尺寸修复（本地完成，待用户确认）
 
