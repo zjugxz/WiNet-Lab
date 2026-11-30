@@ -2,6 +2,8 @@
 
 本目录供用户及后续 agent 了解已确认需求、当前进度和证据。文档随任务进展更新。
 
+最新本地修复：[Gallery 缩略图尺寸统一](verification/gallery-uniform-photo-size-2026-11-30.md)（2026-11-30）。2026 Group photo 的第二张竖图不再按自然比例撑高网格；五张缩略图统一使用4:3媒体区域，竖图通过`object-fit: contain`完整居中显示，不拉伸、不裁切。图片文件、顺序和数据未改。本地验证后等待用户查看，未推送。
+
 最新本地内容批次：[Advanced Materials 智能透明超表面 Research 卡片](verification/research-intelligent-transparency-metasurface-2026-11-30.md)（2026-11-30）。用户明确要求将 p77 加入 Research 的 Bits Meet Physics；现为该分区首张卡片，显示 Advanced Materials 2026、复用 p77 Cite、提供原字节完整 Demo，并使用 15 秒、714 kb/s 的轻量网页预览与封面。未找到或公开 PDF。Research 当前三方向共9篇、8段视频；本地验证完成后等待用户查看，未推送。
 
 最新发布：[旧个人主页根地址跳转](verification/personal-homepage-root-redirect-2026-09-23.md)（2026-09-23）。用户授权后，`zjugxz/zjugxz.github.io` 已由旧Jekyll主页切换为指向 `https://zjugxz.github.io/xiuzhen-guo-homepage/` 的客户端跳转站；根页和旧子路径、桌面与手机均验证通过。功能提交`1b0bebc`、部署提交`cc53edb`，Deploy site #185与Pages build #148均success；旧源码和Git历史保留，等待用户实际访问确认。

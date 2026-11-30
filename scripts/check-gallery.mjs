@@ -86,32 +86,34 @@ try {
     'Gallery photos are static, not clickable controls',
   );
   assert.equal(await page.locator('.gallery-empty').count(), 0);
-  // Photos scale proportionally: rendered box matches the natural ratio
-  // (no cropping), and tiles share the column width.
-  const ratios = await page
+  // Every thumbnail uses one stable 4:3 media area. object-fit contain keeps
+  // portrait photos complete without stretching or cropping.
+  const boxes = await page
     .locator('.gallery-photo')
     .evaluateAll((nodes) =>
       nodes.map((node) => {
         const image = node;
         const r = image.getBoundingClientRect();
         return {
-          rendered: r.width / r.height,
-          natural: image.naturalWidth / image.naturalHeight,
           width: Math.round(r.width),
+          height: Math.round(r.height),
+          ratio: r.width / r.height,
+          objectFit: getComputedStyle(image).objectFit,
         };
       }),
     );
-  assert.ok(ratios.length > 0);
-  for (const ratio of ratios) {
+  assert.ok(boxes.length > 0);
+  for (const box of boxes) {
     assert.ok(
-      Math.abs(ratio.rendered - ratio.natural) < 0.01,
-      `Photos must render at their natural aspect ratio (rendered ${ratio.rendered.toFixed(3)} vs natural ${ratio.natural.toFixed(3)})`,
+      Math.abs(box.ratio - 4 / 3) < 0.01,
+      `Photo media areas must render at 4:3, got ${box.ratio.toFixed(3)}`,
     );
+    assert.equal(box.objectFit, 'contain');
   }
   assert.equal(
-    new Set(ratios.map((r) => r.width)).size,
+    new Set(boxes.map(({ width, height }) => `${width}x${height}`)).size,
     1,
-    'Photos must share the column width',
+    'Photos must share one rendered width and height',
   );
   // Desktop grids use three equal columns per row.
   await page.setViewportSize({ width: 1440, height: 900 });

@@ -18,6 +18,8 @@
 
 ## 网站
 
+- 2026-11-30用户指出Gallery中Group photo的第二张照片尺寸与其他图片不一致，要求修复。统一所有缩略图的4:3媒体区域；第二张竖图使用`object-fit: contain`完整显示，允许留白但不拉伸、不裁切。保持图片文件、顺序、静态不可点击和桌面三列/手机自适应布局不变。本轮仅本地修改，不自动推送。
+
 - 2026-11-30用户明确要求将`Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces`加入Research页的Bits Meet Physics板块。沿用已核验的Publications p77书目与Wiley Cite，显示Advanced Materials 2026；使用用户resources中的display/demo视频，公开完整原字节Demo并生成带封面的轻量网页预览。当前没有PDF，不生成或恢复Paper下载；原resources保持忽略。本轮仅本地更新，不自动推送。
 
 - 2026-11-30用户要求在Home新增4条News：3条2026-11消息（Advanced Materials智能超表面论文录用、Xiuzhen Guo受邀担任ACM WWW 2027 Area Chair、受邀担任ACM MobiSys 2027 TPC）以及1条2026-10的Long Tan获奖消息。用户随后补充奖项全称为“中国科协青年科技人才培育工程博士生专项计划”，并要求核实英文名称后替换占位。中国科协2026年管理办法确认这是独立项目，且与此前“青年人才托举工程博士生专项计划”不同；CAST英文站及同期官方Newsletter未提供逐字对应的官方英文专名，因此网站采用忠实、无歧义的规范译名`CAST Young Sci-Tech Talent Cultivation Program for Doctoral Students`，消息表述为`was selected for`，不把入选培育计划写成获得奖项。用户同时要求将 DOI `10.1002/adma.75743` 加入Publications。DOI元数据确认正式题名、14位作者、Advanced Materials、2026-11-18在线发表和文章号e75743；首页IF=29.4仅按用户提供内容展示，不作为独立核验标签。本轮授权本地内容更新，不自动沿用此前GitHub推送授权，不新增Research卡片或公开PDF。

@@ -2,6 +2,10 @@
 
 更新时间：2026-11-30（Asia/Shanghai）。
 
+## 当前任务：Gallery 第二张 Group photo 尺寸修复（本地完成，待用户确认）
+
+用户反馈2026 Group photo第二张竖图尺寸与其他图片不一致。Gallery缩略图现统一为4:3媒体区域，图片使用`object-fit: contain`，因此竖图完整居中且不再撑高网格，不拉伸、不裁切；五张公开WebP、数据顺序和静态展示方式均未改变。验证结果见[专项记录](verification/gallery-uniform-photo-size-2026-11-30.md)。仅本地实现，未推送，等待用户查看确认。
+
 ## 当前任务：Advanced Materials 智能透明超表面加入 Research（本地完成，待用户确认）
 
 用户要求将`Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces`加入Bits Meet Physics。已新增为该方向首张卡片，显示Advanced Materials 2026并复用p77的Text/BibTeX/RIS Cite；原始2分06秒Demo逐字节公开，另生成960×512、15秒、714 kb/s、faststart的轻量预览和封面。较长预览会阻塞同排第二段视频，媒体回归发现后改为短预览，完整内容仍由Demo提供。没有本地PDF，Paper保持coming soon且未生成文件。Research现为9篇、8段视频、5个已发表Cite及12项下载。验证结果见[专项记录](verification/research-intelligent-transparency-metasurface-2026-11-30.md)。仅本地实现，未推送，等待用户查看确认。
