@@ -14,7 +14,7 @@ const metadata = z
     z.string(),
     z.object({
       url: z.url({ protocol: /^https$/ }),
-      textStyle: z.enum(['Cell', 'IEEE', 'GB/T 7714']),
+      textStyle: z.enum(['Cell', 'IEEE', 'Wiley', 'GB/T 7714']),
     }),
   )
   .parse(sources);

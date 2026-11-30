@@ -1,6 +1,6 @@
 # 已确认需求
 
-更新日期：2026-09-23（Asia/Shanghai）。
+更新日期：2026-11-30（Asia/Shanghai）。
 
 最新根地址跳转需求（2026-09-23）：用户不再需要旧个人主页 `https://zjugxz.github.io/`，要求访问该根地址时自动跳转到新个人主页 `https://zjugxz.github.io/xiuzhen-guo-homepage/`，并已明确授权修改旧站仓库和部署。已在独立仓库 `zjugxz/zjugxz.github.io` 实施，不修改 WiNet Lab 项目路由；旧源码及 Git 历史保留，可通过回退功能提交恢复。GitHub Pages 采用页面级客户端跳转而非服务器端 301/302；根地址、旧子路径、桌面和手机跳转均已通过技术验证，等待用户实际访问确认。
 
@@ -17,6 +17,8 @@
 最新媒体优化指示：用户在Home/Research性能诊断后明确要求“直接执行修改，更新本地网站的home和Research页的功能”，授权两页作为同一批次实施。现本地已实现响应式WebP、三段压缩预览、faststart和视口加载/播放；保留原图、完整Demo原质量与可见时无需点击的静音循环，并尊重手动暂停。两页之间不再另等确认，本批完成后交用户查看；不自动发布、不视为整站验收。
 
 ## 网站
+
+- 2026-11-30用户要求在Home新增4条News：3条2026-11消息（Advanced Materials智能超表面论文录用、Xiuzhen Guo受邀担任ACM WWW 2027 Area Chair、受邀担任ACM MobiSys 2027 TPC）以及1条2026-10的Long Tan获奖消息。Long Tan消息中的`XXXXXX（中国科协博士生青托XX）`按用户原文保留为待补占位，不猜测正式奖项名称。用户同时要求将 DOI `10.1002/adma.75743` 加入Publications。DOI元数据确认正式题名、14位作者、Advanced Materials、2026-11-18在线发表和文章号e75743；首页IF=29.4仅按用户提供内容展示，不作为独立核验标签。本轮授权本地内容更新，不自动沿用此前GitHub推送授权，不新增Research卡片或公开PDF。
 
 - 2026-10-28用户提供一篇刚被录用的 IEEE Transactions on Mobile Computing 论文 BibTeX：`An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning`，DOI `10.1109/TMC.2026.3739401`。本轮将其作为 Publications 新增记录并补齐 Cite 三种格式；用户查看后指出 Publications 首屏和 Home 均未看到相关信息，因此进一步要求 Home 增加录用消息，并将该论文置于 Publications 的2026分组首位。不据此新增 Research 卡片、公开 PDF 或媒体资源。Crossref 于 2026-10-28 返回匹配元数据。用户随后明确授权将本轮更新推送至 GitHub 远程仓库。
 

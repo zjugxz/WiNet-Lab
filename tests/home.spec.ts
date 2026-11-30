@@ -24,10 +24,7 @@ test('homepage content, links, local assets and accessibility', async ({
   );
   await expect(
     page.getByRole('link', { name: 'Dr. Xiuzhen Guo', exact: true }),
-  ).toHaveAttribute(
-    'href',
-    'https://zjugxz.github.io/xiuzhen-guo-homepage/',
-  );
+  ).toHaveAttribute('href', 'https://zjugxz.github.io/xiuzhen-guo-homepage/');
   const visual = page.getByRole('img', {
     name: /WiNet Lab research word cloud/,
   });
@@ -59,8 +56,12 @@ test('homepage content, links, local assets and accessibility', async ({
     page.getByRole('heading', { name: 'News', exact: true }),
   ).toBeVisible();
   const news = page.getByRole('list', { name: 'Lab news' });
-  await expect(news.getByRole('listitem')).toHaveCount(8);
+  await expect(news.getByRole('listitem')).toHaveCount(12);
   await expect(news.locator('time')).toHaveText([
+    'Nov 2026',
+    'Nov 2026',
+    'Nov 2026',
+    'Oct 2026',
     'Oct 2026',
     'Sep 2026',
     'Aug 2026',
@@ -71,12 +72,10 @@ test('homepage content, links, local assets and accessibility', async ({
     'Apr 2026',
   ]);
   await expect(
-    news
-      .locator('strong')
-      .filter({
-        hasText:
-          /^An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning$/,
-      }),
+    news.locator('strong').filter({
+      hasText:
+        /^An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning$/,
+    }),
   ).toHaveCSS('font-weight', '700');
   await expect(
     news.locator('strong').filter({ hasText: /^BCGscatter$/ }),
@@ -88,6 +87,10 @@ test('homepage content, links, local assets and accessibility', async ({
   await expect(news).toContainText(
     'Young Scientists Fund (Type B) from National Natural Science Foundation China',
   );
+  await expect(news).toContainText('Advanced Materials (IF=29.4)');
+  await expect(news).toContainText('Area Chair for ACM WWW (CCF-A) 2027');
+  await expect(news).toContainText('TPC of ACM MobiSys 2027');
+  await expect(news).toContainText('XXXXXX (中国科协博士生青托XX)');
   await expect(news).toContainText('Cover Paper');
   await expect(news).toContainText('IEEE Transactions on Mobile Computing');
   await expect(news).toContainText('SoftNB');
@@ -133,14 +136,20 @@ test('all navigation destinations share the layout and implemented pages show th
   page,
 }) => {
   await page.goto('/');
-  for (const name of ['Research', 'Publications', 'People', 'Gallery', 'Contact']) {
+  for (const name of [
+    'Research',
+    'Publications',
+    'People',
+    'Gallery',
+    'Contact',
+  ]) {
     await page
       .getByRole('navigation')
       .getByRole('link', { name, exact: true })
       .click();
     await expect(page.getByRole('heading', { level: 1, name })).toBeVisible();
     if (name === 'Publications') {
-      await expect(page.locator('[data-publication]')).toHaveCount(75);
+      await expect(page.locator('[data-publication]')).toHaveCount(76);
     } else if (name === 'Research') {
       await expect(page.getByRole('heading', { level: 2 })).toHaveText([
         'Bits Meet Physics',

@@ -310,5 +310,9 @@
   "p76": {
     "url": "https://doi.org/10.1109/TMC.2026.3739401",
     "textStyle": "IEEE"
+  },
+  "p77": {
+    "url": "https://doi.org/10.1002/adma.75743",
+    "textStyle": "Wiley"
   }
 }

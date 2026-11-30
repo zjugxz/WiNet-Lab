@@ -1,6 +1,10 @@
 # Publications 页面资料与实现准备
 
-更新日期：2026-10-28（Asia/Shanghai）。当前75条、74个出版入口；74条（除p03）提供与Research页一致的Cite入口（Text/BibTeX/RIS，p76于本轮新增）。P71已删除、P34/P37已更新；无Details pending，载体字体/配色及年份分隔已调整。此前版本已纳入用户明确授权的上传，实际部署见[发布记录](verification/release-2026-09-18.md)；本轮仅本地实现，未取得新的推送授权。原资料与内部核验记录可追溯。以下是各轮历史状态，技术发布不代表整页验收。
+更新日期：2026-11-30（Asia/Shanghai）。当前76条、75个出版入口；75条（除p03）提供与Research页一致的Cite入口（Text/BibTeX/RIS，p77为Wiley样式）。P71已删除、P34/P37已更新；无Details pending，载体字体/配色及年份分隔已调整。p77为 DOI `10.1002/adma.75743` 的 Advanced Materials 论文，使用`displayPriority: 2`显示在2026分组首位。此前版本已上传；本轮仅本地实现，未取得新的推送授权。原资料与内部核验记录可追溯。以下是各轮历史状态，技术发布不代表整页验收。
+
+## 2026-11-30 Advanced Materials论文与News（本地待查看）
+
+用户要求Home新增4条消息并将 DOI `10.1002/adma.75743` 加入Publications。Crossref/DOI核对结果为14位作者、正式题名`Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces`、Advanced Materials、2026-11-18在线和文章号e75743。p77提供HTTPS DOI Paper入口及Wiley Text/BibTeX/RIS Cite；不新增Research卡片，不公开本地受限PDF。详细证据见[本轮验证记录](verification/home-publication-p77-2026-11-30.md)。
 
 ## 2026-09-22 全条目Cite完成（本地待查看）
 

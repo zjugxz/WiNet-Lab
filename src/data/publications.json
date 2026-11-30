@@ -1751,5 +1751,38 @@
     "url": "https://doi.org/10.1109/TMC.2026.3739401",
     "verification": "verified",
     "originalCitation": "@ARTICLE{11718031, author={Yan, Yifan and Guo, Xiuzhen and Zhang, Zikang and Zhu, Yaobin and Wang, Xiangguang and Shu, Yuanchao and Chen, Jiming}, journal={IEEE Transactions on Mobile Computing}, title={An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning}, year={2026}, volume={}, number={}, pages={1-14}, keywords={Modeling;Radar;Doppler effect;Flywheels;Training;Grounding;Conferences;Large language models;Pipelines;Educational institutions;Mobile Computing;mmWave Sensing;Machine Learning;Large Language Models}, doi={10.1109/TMC.2026.3739401}}"
+  },
+  {
+    "id": "p77",
+    "sourceNumber": 77,
+    "displayPriority": 2,
+    "title": "Acoustic-Electromagnetic Information Sensing and Security Protection via Intelligent Transparency Metasurfaces",
+    "authors": [
+      "Junwei Zhang",
+      "Long Tan",
+      "Xiangguang Wang",
+      "Zhenjie Qi",
+      "Shaonan Chen",
+      "Jitong Ma",
+      "Huidong Li",
+      "Junyan Dai",
+      "Chunguo Li",
+      "Jiming Chen",
+      "Yuanchao Shu",
+      "Xiuzhen Guo",
+      "Tiejun Cui",
+      "Qiang Cheng"
+    ],
+    "year": 2026,
+    "venue": "Advanced Materials",
+    "venueShort": "Advanced Materials",
+    "type": "journal",
+    "language": "en",
+    "articleNumber": "e75743",
+    "doi": "10.1002/adma.75743",
+    "url": "https://doi.org/10.1002/adma.75743",
+    "publishedOnline": [2026, 11, 18],
+    "verification": "verified",
+    "originalCitation": "Our paper on intelligent metasurface was accepted by Advanced Materials (IF=29.4)! DOI: http://doi.org/10.1002/adma.75743"
   }
 ]

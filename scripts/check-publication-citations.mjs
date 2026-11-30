@@ -21,7 +21,7 @@ const sourceText = async (id, ext) =>
     .trim() + '\n';
 
 const citable = publications.filter((p) => p.id !== 'p03');
-assert.equal(citable.length, 74);
+assert.equal(citable.length, 75);
 assert.equal(sources.p03, undefined);
 
 // Every citable publication ships all three formats from real sources.
@@ -29,7 +29,7 @@ for (const pub of citable) {
   assert.ok(sources[pub.id], `${pub.id}: sources.json entry`);
   assert.match(sources[pub.id].url, /^https:\/\//);
   assert.ok(
-    ['Cell', 'IEEE', 'GB/T 7714'].includes(sources[pub.id].textStyle),
+    ['Cell', 'IEEE', 'Wiley', 'GB/T 7714'].includes(sources[pub.id].textStyle),
     `${pub.id}: text style`,
   );
   const ris = await sourceText(pub.id, 'ris');
@@ -44,9 +44,7 @@ for (const pub of citable) {
     assert.equal(values('T2')[0], pub.venue, `${pub.id}: T2`);
   assert.deepEqual(
     values('AU').map((name) =>
-      name.includes(', ')
-        ? name.split(', ').reverse().join(' ')
-        : name,
+      name.includes(', ') ? name.split(', ').reverse().join(' ') : name,
     ),
     pub.authors,
     `${pub.id}: AU order`,
@@ -68,8 +66,7 @@ for (const pub of citable) {
       pub.pages.replace(/–/g, '-'),
       `${pub.id}: SP/EP`,
     );
-  if (pub.volume)
-    assert.equal(values('VL')[0], pub.volume, `${pub.id}: VL`);
+  if (pub.volume) assert.equal(values('VL')[0], pub.volume, `${pub.id}: VL`);
   if (pub.issue) assert.equal(values('IS')[0], pub.issue, `${pub.id}: IS`);
   assert.ok(ris.endsWith('ER  -\n'), `${pub.id}: ER terminator`);
 
@@ -100,10 +97,15 @@ for (const pub of citable) {
       `${pub.id}: bib venue`,
     );
   if (pub.volume)
-    assert.ok(bib.includes(`  volume = {${pub.volume}},`), `${pub.id}: bib vol`);
+    assert.ok(
+      bib.includes(`  volume = {${pub.volume}},`),
+      `${pub.id}: bib vol`,
+    );
   if (pub.pages && pub.type !== 'book')
     assert.ok(
-      bib.includes(`  pages = {${pub.pages.replace(/(\d)[-–](\d)/g, '$1--$2')}}`),
+      bib.includes(
+        `  pages = {${pub.pages.replace(/(\d)[-–](\d)/g, '$1--$2')}}`,
+      ),
       `${pub.id}: bib pages`,
     );
   if (pub.doi)
@@ -113,7 +115,9 @@ for (const pub of citable) {
     );
 
   const txt = await sourceText(pub.id, 'txt');
-  assert.ok(txt.includes(pub.title), `${pub.id}: txt title`);
+  // Advanced Materials' official Wiley style omits article titles.
+  if (sources[pub.id].textStyle !== 'Wiley')
+    assert.ok(txt.includes(pub.title), `${pub.id}: txt title`);
   assert.ok(txt.includes(pub.venue), `${pub.id}: txt venue`);
   assert.ok(txt.includes(String(pub.year)), `${pub.id}: txt year`);
   if (pub.doi)
@@ -124,15 +128,15 @@ for (const pub of citable) {
 }
 assert.equal(
   Object.keys(sources).filter((id) => /^p\d+$/.test(id)).length,
-  74,
-  'exactly 74 publication registrations',
+  75,
+  'exactly 75 publication registrations',
 );
 
 const browser = await chromium.launch();
 try {
   // Deep interaction sample: Cell text, IEEE journal, USENIX conference
   // without DOI, GB/T Chinese article, and the Springer book.
-  const sample = ['p01', 'p16', 'p23', 'p34', 'p75', 'p76'];
+  const sample = ['p01', 'p16', 'p23', 'p34', 'p75', 'p76', 'p77'];
   for (const base of ['/', '/WiNet-Lab/']) {
     const server = await preview({
       base,
@@ -148,10 +152,10 @@ try {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
       await page.goto(`${origin}${base}publications/`);
-      await expect(page.locator('[data-publication]')).toHaveCount(75);
-      await expect(
-        page.getByRole('button', { name: /^Cite: / }),
-      ).toHaveCount(74);
+      await expect(page.locator('[data-publication]')).toHaveCount(76);
+      await expect(page.getByRole('button', { name: /^Cite: / })).toHaveCount(
+        75,
+      );
       assert.equal(
         await page.locator('#p03 citation-dialog').count(),
         0,
@@ -160,7 +164,9 @@ try {
       // Search behavior stays bound to card text, not citation payloads.
       await page.getByRole('searchbox').fill('wizig');
       await expect(page.locator('[data-publication]:visible')).toHaveCount(2);
-      await page.getByRole('button', { name: 'Clear all', exact: true }).click();
+      await page
+        .getByRole('button', { name: 'Clear all', exact: true })
+        .click();
 
       for (const id of sample) {
         const pub = publications.find((p) => p.id === id);
@@ -238,7 +244,9 @@ try {
       }
       assert.equal(
         (
-          await context.request.get(`${origin}${base}publications/citations/p03.txt`)
+          await context.request.get(
+            `${origin}${base}publications/citations/p03.txt`,
+          )
         ).status(),
         404,
       );
@@ -283,7 +291,7 @@ try {
             name: format.ext === 'txt' ? /^Cite: / : format.label,
             exact: true,
           });
-          await expect(links).toHaveCount(74);
+          await expect(links).toHaveCount(75);
         }
         const ready = plain.waitForEvent('download');
         await plain
@@ -291,16 +299,16 @@ try {
           .first()
           .click();
         const download = await ready;
-        assert.equal(download.suggestedFilename(), 'p76.txt');
+        assert.equal(download.suggestedFilename(), 'p77.txt');
         assert.equal(
           await readFile(await download.path(), 'utf8'),
-          await sourceText('p76', 'txt'),
+          await sourceText('p77', 'txt'),
         );
       } finally {
         await noJS.close();
       }
       console.log(
-        `${base}: 74 citations x 3 formats static+HTTP verified; sample dialogs, search, widths, axe and no-JS passed`,
+        `${base}: 75 citations x 3 formats static+HTTP verified; sample dialogs, search, widths, axe and no-JS passed`,
       );
     } finally {
       await context.close();

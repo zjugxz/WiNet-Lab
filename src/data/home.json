@@ -20,6 +20,26 @@
     "caption": "Updates from the lab",
     "items": [
       {
+        "id": "intelligent-metasurface-advanced-materials-2026",
+        "date": "2026-11",
+        "text": "Our paper on **intelligent metasurface** was accepted by **Advanced Materials (IF=29.4)**!"
+      },
+      {
+        "id": "www-area-chair-2027",
+        "date": "2026-11",
+        "text": "Xiuzhen Guo was invited to serve as an **Area Chair for ACM WWW (CCF-A) 2027**!"
+      },
+      {
+        "id": "mobisys-tpc-2027",
+        "date": "2026-11",
+        "text": "Xiuzhen Guo was invited to serve on the **TPC of ACM MobiSys 2027**!"
+      },
+      {
+        "id": "long-tan-cast-phd-2026",
+        "date": "2026-10",
+        "text": "PhD Long Tan received **XXXXXX (中国科协博士生青托XX)**"
+      },
+      {
         "id": "llm-mmwave-tmc-2026",
         "date": "2026-10",
         "text": "Our work “**An LLM-based Multi-modal Framework for Comprehensive mmWave Data Synthesis, Understanding, and Reasoning**” was accepted by **IEEE Transactions on Mobile Computing**!"

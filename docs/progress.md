@@ -484,6 +484,14 @@ Crossref API 于 2026-10-28 查询成功（HTTP 200），题名、作者顺序�
 
 远程发布完成：`main` 已推送至 `4085f26`，GitHub Actions `Publish WiNet Lab preview` 第27次运行成功。线上 `https://zjugxz.github.io/WiNet-Lab/` 与 `/publications/` 均确认包含完整论文题名，且 p76 位于 Publications 2026分组首位。工作区个人主页相关修改和未跟踪文件未进入提交。此次技术发布验证不代替用户对展示效果的验收。
 
+## 2026-11-30：新增11月News与Advanced Materials论文（本地完成，待用户确认）
+
+用户要求Home新增3条2026-11消息和1条2026-10消息，并将 DOI `10.1002/adma.75743` 加入Publications。Home按用户顺序展示Advanced Materials智能超表面论文、ACM WWW 2027 Area Chair、ACM MobiSys 2027 TPC，10月Long Tan消息排在原TMC消息前；`XXXXXX（中国科协博士生青托XX）`按原文保留待补。IF=29.4仅来自用户提供，不作为Publication标签。
+
+Crossref与DOI内容协商于2026-11-30查询成功，确认论文正式题名、14位作者、Advanced Materials、2026-11-18在线发表、文章号e75743和 DOI。新增p77、HTTPS Paper入口及Wiley Text/BibTeX/RIS Cite；`displayPriority: 2`使p77位于2026分组首位、p76次之。不新增Research卡片，不公开或恢复受限PDF。
+
+验证完成：astro check 59文件零诊断；根路径与`/WiNet-Lab/`各构建24页；Home/Publications 17项回归通过；75条Cite×三格式在两种base均通过静态/HTTP、对话框、无JS、390/1440px和axe检查；子路径检查确认76条论文且零失败请求。4321开发预览及桌面/390px截图确认12条News和p77首位，无重叠。详见[本轮验证记录](verification/home-publication-p77-2026-11-30.md)。本轮不沿用此前推送授权，未推送GitHub，等待用户查看确认。
+
 ## 当前优先任务 F02：真实资料整合与网站初版
 
 当前批次：用户提供7条2026年4月至9月的News，要求填充首页并说明如何加粗。已完成News结构化列表与介绍/新闻共用的 **加粗** 标记支持，等待用户验收。本轮未进入其他页面或后台。
