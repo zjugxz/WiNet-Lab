@@ -3,11 +3,11 @@ import AxeBuilder from '@axe-core/playwright';
 import audit from '../docs/verification/publications-audit-2026-09-18.json' with { type: 'json' };
 import publications from '../src/data/publications.json' with { type: 'json' };
 
-test('76 retained records preserve source citations and the requested deletion is absent', async ({
+test('78 retained records preserve source citations and the requested deletion is absent', async ({
   page,
 }) => {
-  expect(publications).toHaveLength(76);
-  expect(new Set(publications.map((p) => p.id)).size).toBe(76);
+  expect(publications).toHaveLength(78);
+  expect(new Set(publications.map((p) => p.id)).size).toBe(78);
   for (const entry of audit.records) {
     if (entry.id === 71) {
       expect(
@@ -26,7 +26,7 @@ test('76 retained records preserve source citations and the requested deletion i
   }
   expect(
     publications.filter((p) => p.verification === 'pending').map((p) => p.id),
-  ).toEqual(['p03', 'p37']);
+  ).toEqual(['p03', 'p37', 'p78', 'p79']);
   const errors: string[] = [];
   const failures: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -36,7 +36,7 @@ test('76 retained records preserve source citations and the requested deletion i
   });
   await page.goto('/publications/');
   await expect(page).toHaveTitle('Publications | WiNet Lab');
-  await expect(page.locator('[data-publication]:visible')).toHaveCount(76);
+  await expect(page.locator('[data-publication]:visible')).toHaveCount(78);
   await expect(page.locator('#p71')).toHaveCount(0);
   await expect(page.locator('.publication-resource')).toHaveCount(75);
   await expect(page.getByText('Details pending', { exact: true })).toHaveCount(
@@ -63,10 +63,23 @@ test('76 retained records preserve source citations and the requested deletion i
     'href',
     'https://doi.org/10.1002/adma.75743',
   );
-  await expect(page.locator('[data-publication]').first()).toHaveAttribute(
+  await expect(page.locator('[data-year="2026"]').first()).toHaveAttribute(
     'id',
     'p77',
   );
+  const papers2027 = page.getByRole('list', { name: 'Publications from 2027' });
+  await expect(papers2027.getByRole('heading', { level: 3 })).toHaveText([
+    'Cloud Network Data Management with DATACUBE: Enabling Elasticity, Fast Query and Unified Storage',
+    'FluxRelay: A Self-Oscillating Magnetic-to-RF Relay for Remote Speaker Eavesdropping',
+  ]);
+  await expect(papers2027.locator('.publication-details')).toHaveText([
+    'USENIX NSDI · 2027',
+    'IEEE INFOCOM · 2027',
+  ]);
+  await expect(papers2027.locator('.publication-authors').first()).toHaveText(
+    'Xuefeng Liu, Han Zhang, Shize Zhang, Zheyan Zheng, Yong Pan, Junkai Niu, Xiong Xiao, Xiuzhen Guo, et al.',
+  );
+  await expect(papers2027.locator('a, citation-dialog')).toHaveCount(0);
   await expect(page.locator('#p16')).toHaveAttribute('data-year', '2025');
   const expectedOrder = [...publications]
     .sort(
@@ -84,7 +97,7 @@ test('76 retained records preserve source citations and the requested deletion i
   for (const item of publications) {
     await expect(page.locator(`#${item.id} h3`)).toHaveText(item.title);
     await expect(page.locator(`#${item.id} .publication-authors`)).toHaveText(
-      item.authors.join(', '),
+      [...item.authors, ...(item.authorsIncomplete ? ['et al.'] : [])].join(', '),
     );
   }
   expect(errors).toEqual([]);
@@ -95,6 +108,10 @@ test('year and type filters use OR within each group and AND across groups and s
   page,
 }) => {
   await page.goto('/publications/');
+  await page.locator('input[name="year"][value="2027"]').check();
+  await expect(page.getByRole('status')).toHaveText('2 of 78 publications');
+  await expect(page.locator('[data-year-group]:visible h2')).toHaveText('2027');
+  await page.locator('input[name="year"][value="2027"]').uncheck();
   await page.getByRole('searchbox').fill('wizig');
   await expect(page.locator('[data-publication]:visible')).toHaveCount(2);
   await expect(page.locator('#p05')).toBeVisible();
@@ -108,10 +125,10 @@ test('year and type filters use OR within each group and AND across groups and s
   await expect(page.locator('#p27')).toBeVisible();
   await page.locator('input[name="type"][value="journal"]').check();
   await expect(page.locator('[data-publication]:visible')).toHaveCount(2);
-  await expect(page.getByRole('status')).toHaveText('2 of 76 publications');
+  await expect(page.getByRole('status')).toHaveText('2 of 78 publications');
   await expect(page.locator('[data-year-group]:visible')).toHaveCount(2);
   await page.getByRole('button', { name: 'Clear all', exact: true }).click();
-  await expect(page.locator('[data-publication]:visible')).toHaveCount(76);
+  await expect(page.locator('[data-publication]:visible')).toHaveCount(78);
   await page.getByRole('searchbox').fill('Guan Gui');
   await expect(page.locator('[data-publication]:visible')).toHaveCount(1);
   await expect(page.locator('#p72')).toBeVisible();
@@ -133,12 +150,12 @@ test('empty state, reset and keyboard interaction recover the entire list', asyn
     page.getByRole('heading', { name: 'No matching publications' }),
   ).toBeVisible();
   await expect(page.locator('[data-year-group]:visible')).toHaveCount(0);
-  await expect(page.getByRole('status')).toHaveText('0 of 76 publications');
+  await expect(page.getByRole('status')).toHaveText('0 of 78 publications');
   await page
     .getByRole('button', { name: 'Clear filters', exact: true })
     .click();
   await expect(page.getByRole('searchbox')).toBeFocused();
-  await expect(page.locator('[data-publication]:visible')).toHaveCount(76);
+  await expect(page.locator('[data-publication]:visible')).toHaveCount(78);
   await page.getByRole('searchbox').fill('  SOFTNB  ');
   await page.getByRole('searchbox').press('Enter');
   await expect(page).toHaveURL('/publications/');
@@ -152,7 +169,7 @@ test('without JavaScript the full bibliography and paper links remain accessible
   try {
     const page = await context.newPage();
     await page.goto('http://127.0.0.1:4322/publications/');
-    await expect(page.locator('[data-publication]:visible')).toHaveCount(76);
+    await expect(page.locator('[data-publication]:visible')).toHaveCount(78);
     await expect(page.locator('.publication-filters')).not.toBeVisible();
     await expect(page.locator('#p75 .publication-resource')).toHaveAttribute(
       'href',

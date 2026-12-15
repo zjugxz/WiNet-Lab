@@ -1,6 +1,8 @@
 # Publications 页面资料与实现准备
 
-更新日期：2026-11-30（Asia/Shanghai）。当前76条、75个出版入口；75条（除p03）提供与Research页一致的Cite入口（Text/BibTeX/RIS，p77为Wiley样式）。P71已删除、P34/P37已更新；无Details pending，载体字体/配色及年份分隔已调整。p77为 DOI `10.1002/adma.75743` 的 Advanced Materials 论文，使用`displayPriority: 2`显示在2026分组首位。此前版本已上传；本轮仅本地实现，未取得新的推送授权。原资料与内部核验记录可追溯。以下是各轮历史状态，技术发布不代表整页验收。
+更新日期为 2026-12-15（Asia/Shanghai）。本地预览现有 78 条论文记录、75 个出版链接及 75 个 Cite 入口。新增 p78 DATACUBE（USENIX NSDI 2027）和 p79 FluxRelay（IEEE INFOCOM 2027），书目信息来自用户提供的录用资料。DATACUBE 以 `et al.` 表示尚未列名的作者，两条记录均待补正式出版链接与引用资料。
+
+p77 为 DOI `10.1002/adma.75743` 的 Advanced Materials 论文，使用 `displayPriority: 2` 显示在 2026 年分组首位。P71 已删除，P34/P37 已更新。历史记录保留各批次当时的核验状态。
 
 ## 2026-11-30 Advanced Materials论文与News（本地待查看）
 

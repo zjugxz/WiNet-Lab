@@ -1784,5 +1784,41 @@
     "publishedOnline": [2026, 11, 18],
     "verification": "verified",
     "originalCitation": "Our paper on intelligent metasurface was accepted by Advanced Materials (IF=29.4)! DOI: http://doi.org/10.1002/adma.75743"
+  },
+  {
+    "id": "p78",
+    "sourceNumber": 78,
+    "title": "Cloud Network Data Management with DATACUBE: Enabling Elasticity, Fast Query and Unified Storage",
+    "authors": [
+      "Xuefeng Liu",
+      "Han Zhang",
+      "Shize Zhang",
+      "Zheyan Zheng",
+      "Yong Pan",
+      "Junkai Niu",
+      "Xiong Xiao",
+      "Xiuzhen Guo"
+    ],
+    "authorsIncomplete": true,
+    "year": 2027,
+    "venue": "USENIX NSDI",
+    "venueShort": "USENIX NSDI",
+    "type": "conference",
+    "language": "en",
+    "verification": "pending",
+    "originalCitation": "Xuefeng Liu, Han Zhang, Shize Zhang, Zheyan Zheng,Yong Pan, Junkai Niu, Xiong Xiao, Xiuzhen Guo, and etal. \"Cloud Network Data Management with DATACUBE: Enabling Elasticity, Fast Query and Unified Storage\", USENIX NSDI 2027"
+  },
+  {
+    "id": "p79",
+    "sourceNumber": 79,
+    "title": "FluxRelay: A Self-Oscillating Magnetic-to-RF Relay for Remote Speaker Eavesdropping",
+    "authors": ["Long Tan", "Hongyu Wang", "Yuanchao Shu", "Xiuzhen Guo"],
+    "year": 2027,
+    "venue": "IEEE INFOCOM",
+    "venueShort": "IEEE INFOCOM",
+    "type": "conference",
+    "language": "en",
+    "verification": "pending",
+    "originalCitation": "Long Tan, Hongyu Wang, Yuanchao Shu, Xiuzhen Guo, \"FluxRelay: A Self-Oscillating Magnetic-to-RF Relay for Remote Speaker Eavesdropping\", IEEE INFOCOM 2027"
   }
 ]

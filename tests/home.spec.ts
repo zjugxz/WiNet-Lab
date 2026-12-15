@@ -56,8 +56,16 @@ test('homepage content, links, local assets and accessibility', async ({
     page.getByRole('heading', { name: 'News', exact: true }),
   ).toBeVisible();
   const news = page.getByRole('list', { name: 'Lab news' });
-  await expect(news.getByRole('listitem')).toHaveCount(12);
+  await expect(news.getByRole('listitem')).toHaveCount(14);
+  await expect(news.getByRole('listitem').nth(0)).toContainText(
+    'Our paper on cloud networks was accepted by USENIX NSDI 2027!',
+  );
+  await expect(news.getByRole('listitem').nth(1)).toContainText(
+    'Our paper on the metasurface attack “FluxRelay” was accepted by IEEE INFOCOM 2027!',
+  );
   await expect(news.locator('time')).toHaveText([
+    'Dec 2026',
+    'Dec 2026',
     'Nov 2026',
     'Nov 2026',
     'Nov 2026',
@@ -152,7 +160,7 @@ test('all navigation destinations share the layout and implemented pages show th
       .click();
     await expect(page.getByRole('heading', { level: 1, name })).toBeVisible();
     if (name === 'Publications') {
-      await expect(page.locator('[data-publication]')).toHaveCount(76);
+      await expect(page.locator('[data-publication]')).toHaveCount(78);
     } else if (name === 'Research') {
       await expect(page.getByRole('heading', { level: 2 })).toHaveText([
         'Bits Meet Physics',

@@ -48,6 +48,7 @@ const citationId = citationIdFor(item);
             )}
           </>
         ))}
+        {item.authorsIncomplete && ', et al.'}
       </p>
       <p class="publication-details" lang={item.language}>
         {publicationDetails(item)}

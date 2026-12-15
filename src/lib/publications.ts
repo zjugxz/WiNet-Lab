@@ -14,6 +14,7 @@ export interface Publication {
   displayPriority?: number;
   title: string;
   authors: string[];
+  authorsIncomplete?: boolean;
   year: number;
   venue: string;
   venueShort: string;
@@ -65,8 +66,7 @@ export const publications = publicationRecords.toSorted(
     (b.displayPriority ?? 0) - (a.displayPriority ?? 0) ||
     a.sourceNumber - b.sourceNumber,
 );
-// Citations live in the shared registry; an entry appears once its real
-// Text/BibTeX/RIS sources have been collected (p03 is not yet published).
+// Cite appears once Text/BibTeX/RIS sources are registered.
 const registeredCitations = new Set(Object.keys(citationSources));
 export function citationIdFor(item: Publication): string | undefined {
   return registeredCitations.has(item.id) ? item.id : undefined;

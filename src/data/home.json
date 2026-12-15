@@ -20,6 +20,16 @@
     "caption": "Updates from the lab",
     "items": [
       {
+        "id": "datacube-nsdi-2027",
+        "date": "2026-12",
+        "text": "Our paper on cloud networks was accepted by **USENIX NSDI 2027**!"
+      },
+      {
+        "id": "fluxrelay-infocom-2027",
+        "date": "2026-12",
+        "text": "Our paper on the metasurface attack **“FluxRelay”** was accepted by **IEEE INFOCOM 2027**!"
+      },
+      {
         "id": "intelligent-metasurface-advanced-materials-2026",
         "date": "2026-11",
         "text": "Our paper on **intelligent metasurface** was accepted by **Advanced Materials (IF=29.4)**!"

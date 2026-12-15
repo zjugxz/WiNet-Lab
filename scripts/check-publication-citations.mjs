@@ -20,9 +20,10 @@ const sourceText = async (id, ext) =>
     .replace(/\r\n?/g, '\n')
     .trim() + '\n';
 
-const citable = publications.filter((p) => p.id !== 'p03');
+const withoutCitation = new Set(['p03', 'p78', 'p79']);
+const citable = publications.filter((p) => !withoutCitation.has(p.id));
 assert.equal(citable.length, 75);
-assert.equal(sources.p03, undefined);
+for (const id of withoutCitation) assert.equal(sources[id], undefined);
 
 // Every citable publication ships all three formats from real sources.
 for (const pub of citable) {
@@ -152,7 +153,7 @@ try {
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
       await page.goto(`${origin}${base}publications/`);
-      await expect(page.locator('[data-publication]')).toHaveCount(76);
+      await expect(page.locator('[data-publication]')).toHaveCount(78);
       await expect(page.getByRole('button', { name: /^Cite: / })).toHaveCount(
         75,
       );

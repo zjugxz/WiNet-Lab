@@ -1,6 +1,6 @@
 # 已确认需求
 
-更新日期：2026-11-30（Asia/Shanghai）。
+更新日期：2026-12-15（Asia/Shanghai）。
 
 最新根地址跳转需求（2026-09-23）：用户不再需要旧个人主页 `https://zjugxz.github.io/`，要求访问该根地址时自动跳转到新个人主页 `https://zjugxz.github.io/xiuzhen-guo-homepage/`，并已明确授权修改旧站仓库和部署。已在独立仓库 `zjugxz/zjugxz.github.io` 实施，不修改 WiNet Lab 项目路由；旧源码及 Git 历史保留，可通过回退功能提交恢复。GitHub Pages 采用页面级客户端跳转而非服务器端 301/302；根地址、旧子路径、桌面和手机跳转均已通过技术验证，等待用户实际访问确认。
 
@@ -17,6 +17,8 @@
 最新媒体优化指示：用户在Home/Research性能诊断后明确要求“直接执行修改，更新本地网站的home和Research页的功能”，授权两页作为同一批次实施。现本地已实现响应式WebP、三段压缩预览、faststart和视口加载/播放；保留原图、完整Demo原质量与可见时无需点击的静音循环，并尊重手动暂停。两页之间不再另等确认，本批完成后交用户查看；不自动发布、不视为整站验收。
 
 ## 网站
+
+- 2026-12-15 用户要求首页 News 新增 DATACUBE 获 USENIX NSDI 2027 录用及 FluxRelay 获 IEEE INFOCOM 2027 录用的两条消息，并在 Publications 的 2027 年分组录入两篇会议论文。采用用户提供的标题和作者顺序，DATACUBE 的未列名作者显示为 `et al.`。
 
 - 2026-11-30用户明确要求将今天的改动推送GitHub仓库。发布范围为当天已完成的Home News、Advanced Materials Publications/Research、CAST博士生专项计划英文名称、Gallery尺寸修复，以及用户当天将Home p76 News刊名改为`IEEE TMC`的调整；目标为`zjugxz/WiNet-Lab`的`main`。不得夹带9月遗留未提交文件，不公开未录用PDF或原始`resources/`，发布成功不等于用户验收。
 
