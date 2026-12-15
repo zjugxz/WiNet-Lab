@@ -17,7 +17,7 @@
     ]
   },
   "news": {
-    "caption": "Latest updates from the lab",
+    "caption": "Updates from the lab",
     "items": [
       {
         "id": "datacube-nsdi-2027",
