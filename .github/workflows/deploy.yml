@@ -27,6 +27,7 @@ jobs:
           build-cmd: npm run check && npm run build
         env:
           SITE_BASE: /WiNet-Lab/
+          WINET_RELEASE_SHA: ${{ github.sha }}
 
   deploy:
     needs: build
