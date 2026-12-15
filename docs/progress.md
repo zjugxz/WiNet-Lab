@@ -8,6 +8,8 @@
 
 Astro 检查 59 个文件，零诊断。根路径和 `/WiNet-Lab/` 各构建 24 页，17 项 Playwright 测试全部通过，覆盖 2027 年筛选和两页文案。子路径检查通过，现有 75 条 Cite 的三种格式在两种路径均通过专项。4321 本地预览两页均返回 200 并显示新内容。代码与文档随本次本地 Git 提交保存，待用户查看。
 
+用户随后授权推送 GitHub。功能提交 `058c9b4` 已通过 GitHub API 快进至 `zjugxz/WiNet-Lab` 的 `main`，提交哈希与本地一致。构建及部署均成功。线上首页与 Publications 均返回 200，已核对两条录用消息、2027 年分组和两篇完整题名，待用户查看。[GitHub Actions 运行记录](https://github.com/zjugxz/WiNet-Lab/actions/runs/49469332768)
+
 ## 当前任务：2026-11-30 今日改动已发布（待用户确认）
 
 用户明确授权的今日批次已推送`zjugxz/WiNet-Lab`的`main`：Home新News与`IEEE TMC`缩写、p77 Advanced Materials Publication/Cite、CAST博士生专项计划英文名称、Research智能透明超表面卡片/媒体/Cite，以及Gallery第二张Group photo尺寸统一。9月遗留的`docs/github-hosting.md`、`.zcodeignore`和个人主页审计文档未纳入，受限PDF和原始`resources/`未公开。本地整树验证通过；Actions [46389141176](https://github.com/zjugxz/WiNet-Lab/actions/runs/46389141176) success。线上Home、Publications、Research、Gallery、p77两处Cite、预览与完整Demo哈希、手机无溢出及5个无PDF地址404均通过。发布详情见[发布记录](verification/release-2026-11-30.md)；等待用户线上查看，技术发布不记为用户验收。
